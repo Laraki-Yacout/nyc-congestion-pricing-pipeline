@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-20 15:34 UTC",
+  "generated_at": "2026-12-20 12:28 UTC",
   "first_month": "2023-01",
-  "last_month": "2026-09",
-  "raw_trips": 161781947,
-  "kept_trips": 150410406,
+  "last_month": "2026-10",
+  "raw_trips": 166148041,
+  "kept_trips": 154489553,
   "crz_zones": 38,
-  "cbd_fees_collected_usd": 41104373.5,
+  "cbd_fees_collected_usd": 43427125.75,
   "speed_mph_within_zone": {
     "2023": 8.25,
     "2024": 7.91,
     "2025": 8.08,
-    "2026": 7.82
+    "2026": 7.77
   },
   "main_control_group": "outside the zone, trips under 3 miles",
   "effect_within_zone": {
@@ -74,30 +74,30 @@
     },
     "2026 vs 2024": {
       "all hours": {
-        "speed_effect_pct": 0.0145,
+        "speed_effect_pct": 0.0154,
         "ci95": [
-          0.0011,
-          0.0281
+          0.0025,
+          0.0284
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "peak hours": {
-        "speed_effect_pct": 0.0146,
+        "speed_effect_pct": 0.0157,
         "ci95": [
-          -0.0009,
-          0.0305
+          0.0008,
+          0.0309
         ],
-        "months_compared": 9,
-        "significant": false
+        "months_compared": 10,
+        "significant": true
       },
       "overnight hours": {
-        "speed_effect_pct": 0.0101,
+        "speed_effect_pct": 0.0105,
         "ci95": [
-          -0.0013,
-          0.0216
+          -0.0008,
+          0.0219
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": false
       }
     },
@@ -132,30 +132,30 @@
     },
     "2026 vs 2024, trend-adjusted": {
       "all hours": {
-        "speed_effect_pct": 0.0425,
+        "speed_effect_pct": 0.0369,
         "ci95": [
-          0.0068,
-          0.0795
+          0.0024,
+          0.0725
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "peak hours": {
-        "speed_effect_pct": 0.0536,
+        "speed_effect_pct": 0.0471,
         "ci95": [
-          0.0112,
-          0.0977
+          0.0065,
+          0.0894
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "overnight hours": {
-        "speed_effect_pct": 0.0414,
+        "speed_effect_pct": 0.0374,
         "ci95": [
-          0.0114,
-          0.0723
+          0.0072,
+          0.0685
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       }
     }
@@ -199,12 +199,12 @@
         "significant": true
       },
       "2026 vs 2024": {
-        "speed_effect_pct": 0.0247,
+        "speed_effect_pct": 0.0234,
         "ci95": [
-          0.0097,
-          0.0399
+          0.0094,
+          0.0375
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "2025 vs 2024, trend-adjusted": {
@@ -237,12 +237,12 @@
         "significant": true
       },
       "2026 vs 2024": {
-        "speed_effect_pct": -0.0201,
+        "speed_effect_pct": -0.02,
         "ci95": [
-          -0.0337,
-          -0.0064
+          -0.033,
+          -0.0069
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "2025 vs 2024, trend-adjusted": {
@@ -275,12 +275,12 @@
         "significant": true
       },
       "2026 vs 2024": {
-        "speed_effect_pct": -0.0922,
+        "speed_effect_pct": -0.0949,
         "ci95": [
-          -0.1055,
-          -0.0787
+          -0.1077,
+          -0.082
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "2025 vs 2024, trend-adjusted": {
@@ -313,12 +313,12 @@
         "significant": true
       },
       "2026 vs 2024": {
-        "speed_effect_pct": 0.0145,
+        "speed_effect_pct": 0.0154,
         "ci95": [
-          0.0011,
-          0.0281
+          0.0025,
+          0.0284
         ],
-        "months_compared": 9,
+        "months_compared": 10,
         "significant": true
       },
       "2025 vs 2024, trend-adjusted": {

@@ -134,3 +134,6 @@ month_start,segment,control_group,trips,speed_mph,control_speed_mph,speed_ratio,
 2026-09-01,into_zone,"outside the zone, trips under 3 miles",591907,12.9868,8.2206,1.5798,2024,1.5774,0.0015,0.162,after toll
 2026-09-01,out_of_zone,"outside the zone, trips under 3 miles",660549,12.7169,8.2206,1.547,2024,1.4405,0.0739,0.1531,after toll
 2026-09-01,within_zone,"outside the zone, trips under 3 miles",1396226,7.4762,8.2206,0.9095,2024,0.904,0.006,-0.0333,after toll
+2026-10-01,into_zone,"outside the zone, trips under 3 miles",683153,12.7714,8.1028,1.5762,2024,1.6222,-0.0284,0.2339,after toll
+2026-10-01,out_of_zone,"outside the zone, trips under 3 miles",766010,12.6506,8.1028,1.5613,2024,1.4398,0.0844,0.2348,after toll
+2026-10-01,within_zone,"outside the zone, trips under 3 miles",1530003,7.4036,8.1028,0.9137,2024,0.8978,0.0177,0.0286,after toll

@@ -314,3 +314,10 @@ file_month,status,trips
 2026-09-01,negative amount,11587
 2026-09-01,pickup date outside file month,22
 2026-09-01,unknown zone,25939
+2026-10-01,implausible distance,148763
+2026-10-01,implausible duration,91417
+2026-10-01,implausible speed,5071
+2026-10-01,kept,4079147
+2026-10-01,negative amount,12911
+2026-10-01,pickup date outside file month,35
+2026-10-01,unknown zone,28750
